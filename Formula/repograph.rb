@@ -1,25 +1,25 @@
 class Repograph < Formula
   desc "Register, group, and expose local git repos as structured context for AI agents"
   homepage "https://github.com/maikbasel/repograph"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.0/repograph-aarch64-apple-darwin.tar.xz"
-      sha256 "8f6fe5fc8450b6f4d0803cd4ff6810e6e5cfceb6ca0c8686a4adc91fb4e092fa"
+      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.1/repograph-aarch64-apple-darwin.tar.xz"
+      sha256 "c5a773736b223c4d924d4c9d5014b16be0fdba85a6d4ba50b24cfcabffd1ea0b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.0/repograph-x86_64-apple-darwin.tar.xz"
-      sha256 "05e9485b1083c6407adcfe16862d47fececd15c66780ca435680d463225f034d"
+      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.1/repograph-x86_64-apple-darwin.tar.xz"
+      sha256 "cb04dbcf644cc33f079eae853e9da50214a7b2d04d21d166c09678ecff2962f8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.0/repograph-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "31e6dc1e068203d06f0e056c578d8fb2bbe7dc03179c71533d3ce5401a9b8fd4"
+      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.1/repograph-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "227781c505fddf0a2d6e739de3f42023ecaf55b02dd3eaa5b6396a743ad87ab5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.0/repograph-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d03e8cd53a5776e15b21dd2ca861124889a3d3e4582a10e7958c5327f491c509"
+      url "https://github.com/maikbasel/repograph/releases/download/repograph-v0.6.1/repograph-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f4343732aef7f0a1ff1a55c75c9d30dd2c97ada12122f7d8fc6be425a76c8f46"
     end
   end
   license "MIT"
